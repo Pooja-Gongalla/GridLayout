@@ -1,0 +1,104 @@
+.container
+{
+    display:grid;
+    grid-auto-rows:50px;
+    grid-template-columns:repeat(auto-fill,50px);
+     /* grid-auto-flow:row; */
+    grid-auto-columns:50px;
+    width:300px;
+    height:300px;
+    border:1px solid black;
+}
+.square
+{
+    width:30px;
+    height:30px;
+    border:1px solid black;
+}
+
+
+
+
+
+
+
+/*grid-auto-flow	Controls the direction in which items are placed (row or column).	grid-auto-flow: row; or grid-auto-flow: column;
+
+grid-auto-rows	Defines the height of automatically created rows.	grid-auto-rows: 20px;
+
+grid-auto-columns	Defines the width of automatically created columns.	grid-auto-columns: 100px;
+*/
+/*
+grid-auto-rows: 20px;  -“Every automatically created row in the grid will have a height of 20px.”
+*/
+
+
+/*container {
+  display: grid;
+  grid-auto-rows: 50px;
+   grid-template-columns: repeat(auto-fill, 50px); 
+  grid-auto-columns: 50px;
+  width: 300px;
+  height: 300px;
+  border: 1px solid black;
+}
+⚠️ Problem:
+You did not define any columns explicitly,
+and you also didn’t tell the grid how to flow items — whether by rows or by columns.
+
+👉 By default:
+
+css
+Copy code
+grid-auto-flow: row;
+This means items are placed along rows first (left → right),
+but since you didn’t define how many columns to use (grid-template-columns),
+the grid assumes there’s only one column.
+
+So everything stacks vertically (in a single column).
+
+✅ Fix Option 1: Define columns
+css
+Copy code
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 50px);
+  grid-auto-rows: 50px;
+}
+Now your circles will fill the row first, then move to the next row.
+
+✅ Fix Option 2: Change flow direction
+If you want the grid to fill columns first (top → bottom):
+
+css
+Copy code
+.container {
+  display: grid;
+  grid-auto-columns: 50px;
+  grid-auto-rows: 50px;
+  grid-auto-flow: column;
+}
+Now items will stack horizontally first, then wrap into new columns.
+
+🧠 Summary:
+Property	Default	What it means
+grid-auto-flow: row	✅ Default	Fill items across rows first
+grid-auto-flow: column	❌ Not default	Fill items down columns first
+grid-template-columns	none	Without this, grid assumes only one column
+*/
+
+/*grid-auto-columns: 50px;
+grid-auto-rows: 50px;
+you’re defining the size of each cell that the Grid will automatically create when it places items.
+
+🧩 Detailed Explanation:
+Let’s say you didn’t explicitly define rows or columns using grid-template-columns or grid-template-rows.
+
+So when you add child elements inside the grid, the browser automatically creates tracks (rows/columns) to fit them.
+
+grid-auto-columns: 50px; → Every new column created will be 50px wide.
+
+grid-auto-rows: 50px; → Every new row created will be 50px tall.
+
+So yes — these two define the cell size of your automatically generated g
+*/

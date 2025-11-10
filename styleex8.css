@@ -1,0 +1,47 @@
+.container
+{
+    width:400px;
+    height:400px;
+    border:1px solid black;
+    grid-auto-flow:row; /* change to row for horizontal flow */
+    grid-template-columns:repeat(5,1fr);
+     display:grid;
+     place-content: center;
+}
+
+.circle
+{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    border:1px solid black;
+}
+
+/*🧠 1️⃣ grid-template-rows: repeat(5, 1fr);
+
+👉 This defines the rows of your grid — how many horizontal “tracks” (rows) you’ll have and their sizes.
+
+Example meaning:
+
+grid-template-rows: repeat(5, 1fr);
+
+
+means
+➡ create 5 rows
+➡ each row takes equal height (1fr) — “fractional unit” of available height.
+
+So, your grid has 5 equally tall horizontal rows.
+
+🧠 2️⃣ grid-auto-flow: column;
+
+Normally, by default CSS Grid fills cells row by row (left → right, then next row).
+grid-auto-flow: column; changes that direction.
+
+👉 It tells the browser:
+
+“Instead of filling rows first, fill columns first.”
+
+So items will flow top → bottom in each column,
+and then move to the next column (like writing vertically).
+
+*/

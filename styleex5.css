@@ -1,0 +1,32 @@
+.container
+{
+    width:400px;
+    height:400px;
+    display:grid;
+    justify-items:center;
+    align-items:center;
+     gap:10px;
+}
+.row
+{
+    display:grid;
+    grid-auto-flow:column;
+     gap:10px;
+    justify-items:center;
+}
+.circle
+{
+    border:1px solid black;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+}
+
+
+/*Property	Works on	What it aligns
+justify-items / align-items	Individual items inside their grid cells	How each grid item is placed inside its cell
+justify-content / align-content
+*/
+
+/*grid-auto-flow: column; is useful when you want items to appear horizontally in one row, without defining columns explicitly (like a horizontal scroll gallery or navbar).
+*/

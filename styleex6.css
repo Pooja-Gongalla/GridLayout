@@ -1,0 +1,82 @@
+
+.container {
+  display: grid;
+
+  /* Define the basic grid: 3 columns × 3 rows */
+  grid-template: 
+    "a b c" 
+    "d e f" 
+    "g h i"
+    / 120px 150px 120px;
+
+  /* Spacing between rows & columns */
+  row-gap: 20px;
+  column-gap: 30px;
+  /* You can also write as: gap: 20px 30px; 
+  20px → row-gap (vertical spacing) — space between rows
+   gap:20px (it will give the space for both column and row 
+30px → column-gap (horizontal spacing) — space between columns
+
+  */
+
+  /* Align the entire grid inside container */
+  place-content: center; /* same as align-content + justify-content */
+
+  /* Define automatic size for extra items if added later */
+  grid-auto-rows: 100px;
+  grid-auto-columns: 120px;
+
+  width: 600px;
+  height: 500px;
+  border: 3px solid black;
+  background-color: #f5f5f5;
+  margin: 30px auto;
+}
+
+/* Each grid box */
+.box {
+  background-color: lightblue;
+  border: 2px solid #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-family: sans-serif;
+  font-size: 18px;
+}
+
+/* Example: Using grid line controls */
+.box1 {
+  background-color: lightcoral;
+  /* Start at column 1 and span until before column 3 */
+  grid-column-start: 1;
+  grid-column-end: 3; /* spans 2 columns */
+  grid-row-start: 1;
+  grid-row-end: 2;
+}
+
+.box2 {
+  background-color: lightgreen;
+  /* Start and end specific grid lines */
+  grid-column-start: 3;
+  grid-column-end: 4;
+  grid-row-start: 1;
+  grid-row-end: 3; /* spans 2 rows */
+}
+
+.box3 {
+  background-color: lightyellow;
+  /* Align individual item horizontally & vertically */
+  justify-self: center; /* horizontally center */
+  align-self: start; /* top alignment */
+}
+
+.box4 {
+  background-color: lightpink;
+  /* place-self is shorthand for align-self + justify-self */
+  place-self: end center; /* bottom and horizontally center */
+}
+
+
+/*https://chatgpt.com/c/69087392-8d44-8324-b4ab-4a172b901ca8
+*/

@@ -1,0 +1,57 @@
+.container
+{
+    display:grid;
+    grid-template-columns:repeat(12,1fr);
+    gap:10px;
+}
+.item1
+{
+    grid-column:span 12;
+}
+.item2, .item3
+{
+    grid-column:span 6;
+}
+.item4, .item5, .item6
+{
+    grid-column:span 4;
+}
+.item7, .item8, .item9, .item10
+{
+    grid-column:span 3;
+}
+
+.item11, .item12, .item13, .item14, .item15, .item16
+ {
+    grid-column:span 2;
+}
+ .item17, .item18, .item19, .item20, .item21, .item22,  .item23, .item24, .item25, .item26, .item27, .item28
+ {
+    grid-column: span 1;
+ }
+
+.item
+{
+    background-color:yellow;
+    border:1px solid black;
+    display:flex;
+
+}
+
+
+/*Here’s what <span> does 👇
+
+🌿 1. <span> is an inline container
+
+It doesn’t start on a new line (unlike <div>).
+
+It only takes up as much width as the content inside it.
+
+It’s used to apply styles to part of text or inline content inside a larger element.
+
+
+<span> is used when you want to style or target only a small portion of text within a block element (like <div>, <p>, etc.).
+
+It has no visual effect by itself, but becomes useful when combined with CSS.
+
+*/

@@ -1,0 +1,44 @@
+.container
+{
+   display:grid;
+   grid-template-columns:repeat(4,1fr);
+   grid-template:areas:
+   {
+       "header header header header"
+       "leftsidebar  maincontent maincontent rightsidebar"
+       "footer1 footer2 footer3 footer4"; 
+   }
+   width:700px;
+   height:400px;
+   gap:10px;
+}
+.header
+{
+    grid-area:header; background-color:blue;
+}
+.leftsidebar
+{
+    grid-area:leftsidebar; background-color:green;
+
+}
+.maincontent
+{
+    grid-area:maincontent; background-color:red;
+
+}
+.rightsidebar
+{
+    grid-area:rightsidebar; background-color:yellow;
+}
+.footer
+{
+    grid-area:footer; background-color:orange;
+}
+
+.box
+{
+    border:1px solid black;
+
+}
+
+

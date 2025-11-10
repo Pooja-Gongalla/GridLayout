@@ -1,0 +1,37 @@
+  .container {
+      width: 500px;
+      height: 500px;
+      border: 1px solid black;
+      display: grid;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .box {
+      height: 90px;
+      background-color: orange;
+      border: 1px solid #999;
+    }
+
+    .wide {
+      grid-column: span 2;
+    }
+
+    .small {
+      grid-column: span 1;
+    }
+
+    /* Optional specific row styling */
+    .row-1 .wide {
+      width: 100%;
+    }
+
+    .row-1 .small {
+      width: 70%;
+    }
